@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/kannikahr/leetcode-solutions/tree/master/0118-pascals-triangle) |
 | [0268-missing-number](https://github.com/kannikahr/leetcode-solutions/tree/master/0268-missing-number) |
 | [0336-palindrome-pairs](https://github.com/kannikahr/leetcode-solutions/tree/master/0336-palindrome-pairs) |
+| [0704-binary-search](https://github.com/kannikahr/leetcode-solutions/tree/master/0704-binary-search) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/kannikahr/leetcode-solutions/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Hash Table
 |  |
@@ -201,4 +202,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/kannikahr/leetcode-solutions/tree/master/0268-missing-number) |
+| [0704-binary-search](https://github.com/kannikahr/leetcode-solutions/tree/master/0704-binary-search) |
 <!---LeetCode Topics End-->
